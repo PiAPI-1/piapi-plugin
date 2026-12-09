@@ -1,6 +1,6 @@
 {
   "name": "piapi",
-  "version": "0.2.0",
+  "version": "0.2.1",
   "description": "Create and edit images, and create videos, music and 3D models with your PiAPI account. See prices first, approve spending on PiAPI, and track results.",
   "author": {
     "name": "PiAPI",
@@ -19,5 +19,8 @@
     "music",
     "3d",
     "generation"
-  ]
+  ],
+  "displayName": "PiAPI",
+  "icon": ".claude-plugin/icon.png",
+  "license": "MIT"
 }
