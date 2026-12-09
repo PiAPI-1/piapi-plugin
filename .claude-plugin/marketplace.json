@@ -1,7 +1,7 @@
 {
   "name": "piapi-plugins",
   "owner": {
-    "name": "Qubico",
+    "name": "PiAPI",
     "email": "contact@piapi.ai"
   },
   "plugins": [
@@ -11,7 +11,7 @@
       "description": "Images, video, music and 3D with PiAPI.",
       "version": "0.1.0",
       "author": {
-        "name": "Qubico"
+        "name": "PiAPI"
       }
     }
   ],
