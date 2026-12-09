@@ -1,0 +1,19 @@
+{
+  "name": "piapi-plugins",
+  "owner": {
+    "name": "Qubico",
+    "email": "contact@piapi.ai"
+  },
+  "plugins": [
+    {
+      "name": "piapi",
+      "source": "./plugins/piapi",
+      "description": "Images, video, music and 3D with PiAPI.",
+      "version": "0.1.0",
+      "author": {
+        "name": "Qubico"
+      }
+    }
+  ],
+  "description": "PiAPI media generation plugins and skills for AI assistants."
+}

@@ -1,0 +1,16 @@
+{
+  "name": "piapi",
+  "version": "0.1.0",
+  "description": "Create and edit images, generate videos and music, and create 3D models with PiAPI. Check prices and track task results.",
+  "author": {
+    "name": "Qubico",
+    "email": "contact@piapi.ai",
+    "url": "https://piapi.ai"
+  },
+  "homepage": "https://piapi.ai",
+  "repository": "https://github.com/PiAPI-1/piapi-plugin",
+  "documentationUrl": "https://piapi.ai/mcp/guide",
+  "supportUrl": "https://piapi.ai/mcp/guide#if-something-goes-wrong",
+  "privacyPolicyUrl": "https://piapi.ai/privacy-policy",
+  "termsOfServiceUrl": "https://piapi.ai/terms-and-conditions"
+}

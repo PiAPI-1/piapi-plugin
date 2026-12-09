@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "piapi": {
+      "type": "http",
+      "url": "https://piapi.ai/mcp/studio"
+    }
+  }
+}
