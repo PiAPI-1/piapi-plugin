@@ -1,6 +1,8 @@
-# PiAPI plugins
+# PiAPI plugin for Claude
 
-Public plugin configurations and skills for AI assistants, maintained by PiAPI. The initial package supports Claude; other platform packages can be added separately.
+The PiAPI plugin lets Claude create and edit images, and create videos, music and 3D models with your PiAPI account. It connects to PiAPI's hosted MCP server at `https://piapi.ai/mcp/studio` and adds skills that tell Claude how to use those tools safely.
+
+This repository is not listed in, or approved for, the Anthropic plugin directory.
 
 ## Install in Claude Code
 
@@ -9,24 +11,34 @@ Public plugin configurations and skills for AI assistants, maintained by PiAPI. 
 /plugin install piapi@piapi-plugins
 ```
 
-In Claude clients supporting custom marketplaces, add this repository URL. Availability depends on the client and workspace policy. This repository does not imply approval or listing in the Anthropic directory.
+Then run `/mcp`, choose the PiAPI server and sign in through the browser. You need a PiAPI account with balance for paid creations. No API key is needed, and none belongs in this repository.
 
-Connect PiAPI and complete browser OAuth. A PiAPI account is required. Paid generation requires balance and follows account spending settings. No API keys or passwords belong in this repository.
+Other Claude apps that support custom plugin marketplaces can add this repository's URL. Availability depends on the app and on your workspace's policy.
 
-## Capabilities
+## What it can do
 
-Five skills cover mixed requests, image creation/editing, video, music and 3D. Live MCP tools provide prices, account summary and task results. The backend remains hosted at https://piapi.ai/mcp/studio.
+| Media | Tools |
+| --- | --- |
+| Images | `create_image`: create from text, or edit an image given as a link |
+| Video | `create_seedance_video`, `create_kling_video`, `create_kling4_omni_video`, `create_hailuo_video`, `create_h3_video`, `animate_kling_effect`, `transfer_kling_motion`, `create_kling_avatar`, `kling_sound_or_lip_sync` |
+| Music | `create_audio`, `edit_or_extend_music` |
+| 3D | `process_3d`: a GLB model from an image link or text |
+| Account | `get_account_summary`, `list_models`, `quote_charge`, `get_task` |
 
-Try: “Quote a square watercolor image of a mountain lake with PiAPI. Do not generate yet.”
+Input media must be public HTTPS links or earlier PiAPI results; files attached in the chat are not sent to PiAPI. Explicit adult content is declined. There are no speech or voice-cloning tools.
 
-## Layout and submission
+## Spending
+
+Every creation uses your PiAPI balance. Claude can show the price first without creating anything. Depending on your PiAPI spending settings, a request either starts at once or waits until you approve the price on piapi.ai; Claude cannot approve for you. A daily limit for assistants applies. Sending an approved request again returns the same task instead of charging again. Credits cannot be bought through Claude.
+
+Try: "How much would a square watercolor picture of a mountain lake cost with PiAPI? Don't create it yet."
+
+## Repository layout
 
 - `.claude-plugin/marketplace.json`: marketplace index.
-- `plugins/piapi/.claude-plugin/plugin.json`: plugin manifest.
-- `plugins/piapi/.mcp.json`: remote MCP connection.
-- `plugins/piapi/skills/`: workflow instructions.
-
-For directory submission select this repository and subdirectory `plugins/piapi`. Disclose generation capabilities accurately. Publication requires review under the applicable directory policies.
+- `plugins/piapi/.claude-plugin/plugin.json`: plugin manifest, including the documentation, support, privacy policy and terms links used for directory listings.
+- `plugins/piapi/.mcp.json`: the remote MCP server.
+- `plugins/piapi/skills/`: one skill for general requests and one each for images, video, music and 3D.
 
 ## Validation
 
@@ -35,8 +47,6 @@ claude plugin validate ./plugins/piapi
 claude plugin validate .
 ```
 
-[Guide](https://piapi.ai/mcp/guide) · [Privacy](https://piapi.ai/privacy-policy) · [Terms](https://piapi.ai/terms-and-conditions)
+The validator warns that Claude Code ignores `documentationUrl`, `supportUrl`, `privacyPolicyUrl` and `termsOfServiceUrl`. That is expected: the directory reads these fields at submission.
 
-Contact: contact@piapi.ai
-
-Only public client configuration and instructions belong here. Do not commit credentials, user data or backend source.
+[Guide](https://piapi.ai/mcp/guide) · [Privacy policy](https://piapi.ai/privacy-policy) · [Terms](https://piapi.ai/terms-and-conditions) · Contact: contact@piapi.ai

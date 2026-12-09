@@ -8,8 +8,7 @@
     {
       "name": "piapi",
       "source": "./plugins/piapi",
-      "description": "Images, video, music and 3D with PiAPI.",
-      "version": "0.1.0",
+      "description": "Create images, videos, music and 3D models with your PiAPI account.",
       "author": {
         "name": "PiAPI"
       }
