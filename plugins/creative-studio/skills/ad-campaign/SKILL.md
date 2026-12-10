@@ -8,7 +8,7 @@ description: "Use when the user wants coordinated product ads for square, vertic
 Set `workflow` to `ad_campaign`. Collect brand, headline, cta and hex color. Produce three backgrounds (1:1, 9:16, 16:9). Text is applied by the export renderer, not generated into the background. The preview is the source image; the downloadable PNG has the text layout. Copy is fixed in the saved brief; create a new brief if the campaign copy must change.
 
 ## Connection and inputs
-Use the connected `piapi-creative` server and its actual schemas. If unavailable, ask the user to connect their PiAPI account through `/mcp`; never ask for passwords or API keys. This development plugin requires the Creative Studio backend to be deployed before it can connect.
+Use the connected `piapi-creative` server and its actual schemas. If unavailable, ask the user to connect their PiAPI account through `/mcp`; never ask for passwords or API keys.
 
 Use a user-provided public HTTPS product photo or an existing PiAPI result URL. Chat attachments and local paths are not automatically uploaded. Direct users to the Creative Studio web page to upload a photo. Confirm the product benefit, style and copy; do not invent claims or permission to use third-party media. These workflows use third-party image/video models through PiAPI, not a user's upstream provider account.
 

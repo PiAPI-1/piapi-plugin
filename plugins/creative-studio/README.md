@@ -1,8 +1,15 @@
-# PiAPI Creative Studio (development)
+# PiAPI Creative Studio
 
 Three product-focused production workflows: product photography, coordinated advertising images, and short product films. The plugin uses the user's PiAPI account and balance. It is not approved by Anthropic and has not been submitted as this new product.
 
-This branch contains a development plugin; the `/mcp/creative` backend and `/mcp/creative-studio` web app must be deployed and verified before installation works against production. The existing PiAPI plugin remains unchanged. This plugin is intentionally not added to the public marketplace index until deployment is accepted.
+## Install in Claude Code
+
+Run these commands in Claude Code:
+
+    /plugin marketplace add PiAPI-1/piapi-plugin
+    /plugin install piapi-creative-studio@piapi-plugins
+
+Open /mcp and sign in to your PiAPI account. Try: “Plan three product photos from my product image and show me the price.” Approve each paid generation on PiAPI.
 
 ## Test locally
 

@@ -8,7 +8,7 @@ description: "Use when the user wants a short product-focused film with an openi
 Set `workflow` to `product_film`. Collect aspect_ratio (9:16 by default), brand, headline and cta. The plan has three five-second video shots. Export joins the shots, adds titles and a two-second brand end card (target 17 seconds). Export is silent: no music or generated speech. Short or invalid source clips may fail validation; report the actual result, never promise a duration that was not rendered.
 
 ## Connection and inputs
-Use the connected `piapi-creative` server and its actual schemas. If unavailable, ask the user to connect their PiAPI account through `/mcp`; never ask for passwords or API keys. This development plugin requires the Creative Studio backend to be deployed before it can connect.
+Use the connected `piapi-creative` server and its actual schemas. If unavailable, ask the user to connect their PiAPI account through `/mcp`; never ask for passwords or API keys.
 
 Use a user-provided public HTTPS product photo or an existing PiAPI result URL. Chat attachments and local paths are not automatically uploaded. Direct users to the Creative Studio web page to upload a photo. Confirm the product benefit, style and copy; do not invent claims or permission to use third-party media. These workflows use third-party image/video models through PiAPI, not a user's upstream provider account.
 

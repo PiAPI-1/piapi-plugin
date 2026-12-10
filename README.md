@@ -51,6 +51,6 @@ The validator warns that Claude Code ignores `documentationUrl`, `supportUrl`, `
 
 [Guide](https://piapi.ai/mcp/guide) · [Privacy policy](https://piapi.ai/privacy-policy) · [Terms](https://piapi.ai/terms-and-conditions) · Contact: contact@piapi.ai
 
-## Creative Studio development
+## Creative Studio
 
-A separate [Creative Studio plugin](plugins/creative-studio/README.md) provides product photography, advertising asset sets and product-film workflows. It is a development package with a new MCP endpoint; it is not added to this marketplace index and must not be publicly submitted before its backend and provider arrangements are verified. The existing PiAPI plugin above is unchanged.
+Install `piapi-creative-studio@piapi-plugins` from this marketplace for product photography, advertising assets and short product films. [Installation and workflow guide](plugins/creative-studio/README.md).

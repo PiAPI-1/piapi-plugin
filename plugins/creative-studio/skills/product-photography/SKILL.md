@@ -8,7 +8,7 @@ description: "Use when the user wants a consistent set of product packshots, mat
 Set `workflow` to `product_photography`. The plan contains hero (1:1), detail (1:1) and lifestyle (16:9) photos. Keep the actual product recognizable. The image export normalizes framing and resolution; it does not add ad copy.
 
 ## Connection and inputs
-Use the connected `piapi-creative` server and its actual schemas. If unavailable, ask the user to connect their PiAPI account through `/mcp`; never ask for passwords or API keys. This development plugin requires the Creative Studio backend to be deployed before it can connect.
+Use the connected `piapi-creative` server and its actual schemas. If unavailable, ask the user to connect their PiAPI account through `/mcp`; never ask for passwords or API keys.
 
 Use a user-provided public HTTPS product photo or an existing PiAPI result URL. Chat attachments and local paths are not automatically uploaded. Direct users to the Creative Studio web page to upload a photo. Confirm the product benefit, style and copy; do not invent claims or permission to use third-party media. These workflows use third-party image/video models through PiAPI, not a user's upstream provider account.
 
