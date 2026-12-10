@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "piapi-creative": {
+      "type": "http",
+      "url": "https://piapi.ai/mcp/creative"
+    }
+  }
+}

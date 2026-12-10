@@ -50,3 +50,7 @@ claude plugin validate .
 The validator warns that Claude Code ignores `documentationUrl`, `supportUrl`, `privacyPolicyUrl` and `termsOfServiceUrl`. That is expected: the directory reads these fields at submission.
 
 [Guide](https://piapi.ai/mcp/guide) · [Privacy policy](https://piapi.ai/privacy-policy) · [Terms](https://piapi.ai/terms-and-conditions) · Contact: contact@piapi.ai
+
+## Creative Studio development
+
+A separate [Creative Studio plugin](plugins/creative-studio/README.md) provides product photography, advertising asset sets and product-film workflows. It is a development package with a new MCP endpoint; it is not added to this marketplace index and must not be publicly submitted before its backend and provider arrangements are verified. The existing PiAPI plugin above is unchanged.
