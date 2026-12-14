@@ -1,8 +1,8 @@
 {
   "mcpServers": {
-    "piapi-creative": {
+    "piapi-layouts": {
       "type": "http",
-      "url": "https://piapi.ai/mcp/creative"
+      "url": "https://piapi.ai/mcp/design"
     }
   }
 }

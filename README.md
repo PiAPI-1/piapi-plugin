@@ -1,13 +1,13 @@
 # PiAPI plugins for Claude
 
-For product photography, coordinated ad images and short product films, install **[PiAPI Creative Studio](plugins/creative-studio/README.md)** in Claude Code:
+For branded layouts using your own pictures, install **[PiAPI Creative Studio](plugins/creative-studio/README.md)** in Claude Code:
 
 ```text
 /plugin marketplace add PiAPI-1/piapi-plugin
 /plugin install piapi-creative-studio@piapi-plugins
 ```
 
-Run `/mcp` to sign in to PiAPI. Ask Claude to plan a product shoot and show the price. You approve each paid generation on PiAPI.
+Run `/mcp` to sign in to PiAPI. Ask Claude to save brand copy and open a layout. Choose your picture locally in the editor.
 
 ## General media plugin
 

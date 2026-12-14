@@ -16,7 +16,7 @@
     {
       "name": "piapi-creative-studio",
       "source": "./plugins/creative-studio",
-      "description": "Plan product photos, ad sets and short films. Approve each generation on PiAPI and export finished assets.",
+      "description": "Arrange your own product photo, logo and copy in square posts, vertical stories and wide banners. Download a PNG or print to PDF in your browser.",
       "author": {
         "name": "PiAPI"
       }

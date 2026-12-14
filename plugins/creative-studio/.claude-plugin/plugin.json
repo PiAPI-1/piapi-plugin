@@ -1,22 +1,22 @@
 {
   "name": "piapi-creative-studio",
-  "version": "0.1.0",
-  "description": "Plan product photography, coordinated ad assets and short product films. Approve each price with your PiAPI account, revise individual results and export branded deliverables.",
+  "version": "0.2.0",
+  "description": "Arrange your own product photo, logo and copy in square posts, vertical stories and wide banners. Download a PNG or print to PDF in your browser.",
   "author": {
     "name": "PiAPI",
     "email": "contact@piapi.ai",
     "url": "https://piapi.ai"
   },
-  "homepage": "https://piapi.ai/mcp/creative-studio",
+  "homepage": "https://piapi.ai/mcp/layouts",
   "repository": "https://github.com/PiAPI-1/piapi-plugin",
   "documentationUrl": "https://github.com/PiAPI-1/piapi-plugin/blob/main/plugins/creative-studio/README.md",
   "supportUrl": "https://piapi.ai/mcp/guide#if-something-goes-wrong",
   "privacyPolicyUrl": "https://piapi.ai/privacy-policy",
   "termsOfServiceUrl": "https://piapi.ai/terms-and-conditions",
   "keywords": [
-    "product-photography",
-    "advertising",
-    "product-film"
+    "layout",
+    "brand",
+    "typography"
   ],
   "displayName": "PiAPI Creative Studio",
   "icon": "./.claude-plugin/icon.png",
