@@ -6,14 +6,6 @@
   },
   "plugins": [
     {
-      "name": "piapi",
-      "source": "./plugins/piapi",
-      "description": "Create images, videos, music and 3D models with your PiAPI account.",
-      "author": {
-        "name": "PiAPI"
-      }
-    },
-    {
       "name": "piapi-creative-studio",
       "source": "./plugins/creative-studio",
       "description": "Arrange your own product photo, logo and copy in square posts, vertical stories and wide banners. Download a PNG or print to PDF in your browser.",
@@ -22,5 +14,5 @@
       }
     }
   ],
-  "description": "PiAPI media generation plugins and skills for AI assistants."
+  "description": "PiAPI Creative Studio for branded layouts using your own pictures."
 }
